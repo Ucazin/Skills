@@ -1,0 +1,8 @@
+skills:
+  secondsky-claude-skills-skilld:
+    packageName: secondsky-claude-skills
+    version: main
+    repo: secondsky/claude-skills
+    source: "https://github.com/secondsky/claude-skills/tree/main/docs"
+    syncedAt: 2026-05-18
+    generator: skilld
